@@ -36,6 +36,9 @@ class AnimalCrossingController extends Controller
     public $realText = '';
     public $isSend = false;
     public $notFound = true;
+    public $lineAccessToken;
+    public $lineChannelSecret;
+    public $lineBot;
 
     public function __construct()
     {
