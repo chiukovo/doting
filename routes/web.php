@@ -55,6 +55,11 @@ Route::get('/guide/move-out', function () {
   return view('guides.move-out');
 });
 
+//guide: Animal Crossing / Switch gear buying guide
+Route::get('/guide/switch-gear', function () {
+  return view('guides.switch-gear');
+});
+
 //家具服飾api
 Route::post('/items/search', 'ItemsController@getItemsSearch');
 Route::get('/items/getAllType', 'ItemsController@getAllType');
