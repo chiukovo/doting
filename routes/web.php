@@ -50,6 +50,11 @@ Route::get('/instructions', function () {
   return view('instructions');
 });
 
+//guide: how to make a villager move out
+Route::get('/guide/move-out', function () {
+  return view('guides.move-out');
+});
+
 //家具服飾api
 Route::post('/items/search', 'ItemsController@getItemsSearch');
 Route::get('/items/getAllType', 'ItemsController@getAllType');
