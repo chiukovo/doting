@@ -171,6 +171,12 @@
             </div>
           </div>
           @include('layouts.ads2')
+          <div class="card mt-3">
+            <div class="card-header">動森攻略指南</div>
+            <div class="card-body">
+              <p>查到喜歡的居民，想邀請他上島？用 amiibo 卡可以指定邀請，選購前先看<a href="/guide/switch-gear">動森周邊選購指南：amiibo 卡、Switch 主機與配件怎麼選</a>。島上已經滿員的話，搭配<a href="/guide/move-out">讓居民搬走教學</a>就能換居民；還在還房貸的玩家，可以參考<a href="/guide/make-money">動物森友會怎麼賺錢：大頭菜、化石、搖錢樹教學</a>。</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>

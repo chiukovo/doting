@@ -60,6 +60,11 @@ Route::get('/guide/switch-gear', function () {
   return view('guides.switch-gear');
 });
 
+//guide: how to make bells (turnips, fossils, money trees)
+Route::get('/guide/make-money', function () {
+  return view('guides.make-money');
+});
+
 //家具服飾api
 Route::post('/items/search', 'ItemsController@getItemsSearch');
 Route::get('/items/getAllType', 'ItemsController@getAllType');

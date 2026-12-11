@@ -80,6 +80,7 @@
             <h3 class="mt-4">相關工具</h3>
             <ul>
               <li><a href="/guide/switch-gear">動森周邊選購指南</a>：amiibo 卡、Switch 主機與配件怎麼選</li>
+              <li><a href="/guide/make-money">動物森友會怎麼賺錢</a>：大頭菜、化石、搖錢樹賺鈴錢教學</li>
               <li><a href="/animals/list">動物圖鑑</a>：查每位居民的個性、種族、生日與口頭禪</li>
               <li><a href="/animals/compatible">動物相容性分析</a>：看居民之間的相處合不合</li>
               <li><a href="/animals/analysis">動物分析</a>：找你最喜歡的島民組合</li>
