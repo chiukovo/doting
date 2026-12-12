@@ -208,7 +208,7 @@
             <div class="card">
               <div class="card-header">動森攻略指南</div>
               <div class="card-body">
-                <p>想邀請這位居民上島？amiibo 卡可以指定邀請，選購前先看<a href="/guide/switch-gear">動森周邊選購指南：amiibo 卡、Switch 主機與配件怎麼選</a>；島上滿員時搭配<a href="/guide/move-out">讓居民搬走教學</a>換居民，還在存鈴錢的玩家可以參考<a href="/guide/make-money">動物森友會怎麼賺錢教學</a>。</p>
+                <p>想邀請這位居民上島？amiibo 卡可以指定邀請，選購前先看<a href="/guide/switch-gear">動森周邊選購指南：amiibo 卡、Switch 主機與配件怎麼選</a>；島上滿員時搭配<a href="/guide/move-out">讓居民搬走教學</a>換居民，還在存鈴錢的玩家可以參考<a href="/guide/make-money">動物森友會怎麼賺錢教學</a>。聖誕節快到了，也別錯過<a href="/guide/toy-day">玩具日攻略：12/24 鈴鈴送禮流程、飾品怎麼搖、獎勵清單</a>。</p>
               </div>
             </div>
           </div>

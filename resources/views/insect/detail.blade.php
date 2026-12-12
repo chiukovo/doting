@@ -149,6 +149,12 @@
                 </ul>
               </div>
             </div>
+            <div class="card">
+              <div class="card-header">動森攻略指南</div>
+              <div class="card-body">
+                <p>抓到的蟲先別急著賣，搭配<a href="/guide/make-money">動物森友會怎麼賺錢教學</a>能賣出更好價錢；12 月是節慶季，別錯過<a href="/guide/toy-day">玩具日攻略：12/24 鈴鈴送禮流程、飾品怎麼搖、獎勵清單</a>，也回<a href="/insect/list">昆蟲圖鑑</a>看本月還能抓到哪些蟲。</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
