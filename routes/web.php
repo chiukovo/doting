@@ -65,6 +65,11 @@ Route::get('/guide/make-money', function () {
   return view('guides.make-money');
 });
 
+//guide: Toy Day (Christmas) event walkthrough
+Route::get('/guide/toy-day', function () {
+  return view('guides.toy-day');
+});
+
 //家具服飾api
 Route::post('/items/search', 'ItemsController@getItemsSearch');
 Route::get('/items/getAllType', 'ItemsController@getAllType');
