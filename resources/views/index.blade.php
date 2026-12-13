@@ -112,6 +112,35 @@
       </li>
     </ul>
   </div>
+  <div class="container mt-3">
+    <div class="card">
+      <div class="card-header">動物森友會攻略</div>
+      <div class="card-body">
+        <div class="row">
+          <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/december"><strong>12 月魚蟲圖鑑</strong></a>
+            <p>北半球 12 月新進場魚蟲清單、完整出現時間與售價，遠東哲羅魚、皇帶魚先衝這兩種。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/toy-day"><strong>玩具日攻略（12/24）</strong></a>
+            <p>鈴鈴送禮流程、飾品怎麼搖、玩具日獎勵清單，聖誕節前先看這篇準備。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/make-money"><strong>動物森友會怎麼賺錢</strong></a>
+            <p>大頭菜、化石、搖錢樹與高價魚蟲的賺鈴錢教學，還房貸不用慢慢存。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/move-out"><strong>讓居民搬走教學</strong></a>
+            <p>想換掉不喜歡的居民？搬走機制、時間旅行與 amiibo 換人方法整理。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/switch-gear"><strong>動森周邊選購指南</strong></a>
+            <p>amiibo 卡、Switch 主機與配件怎麼選，邀請指定居民上島前先看。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
   <div class="first-container container">
     <!-- 小橫條廣告 -->
     <div style="min-height: 280px">

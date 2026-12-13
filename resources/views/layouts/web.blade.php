@@ -104,6 +104,16 @@
               </li>
               <li><a href="/expression/list">表情</a></li>
               <li class="sub-nav">
+                <a href="#">攻略</a>
+                <ul>
+                  <li><a href="/guide/december">12 月魚蟲圖鑑</a></li>
+                  <li><a href="/guide/toy-day">玩具日攻略</a></li>
+                  <li><a href="/guide/make-money">怎麼賺錢教學</a></li>
+                  <li><a href="/guide/move-out">讓居民搬走教學</a></li>
+                  <li><a href="/guide/switch-gear">動森周邊選購指南</a></li>
+                </ul>
+              </li>
+              <li class="sub-nav">
                 <a href="#">豆丁</a>
                 <ul>
                   <li><a href="/instructions">豆丁教學</a></li>
