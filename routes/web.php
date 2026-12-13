@@ -70,6 +70,24 @@ Route::get('/guide/toy-day', function () {
   return view('guides.toy-day');
 });
 
+//guide: December critters (Northern Hemisphere), lists from DB month columns
+Route::get('/guide/december', function () {
+  $december = function ($table) {
+    return DB::table($table)
+      ->whereIn('m12', ['全', '北'])
+      ->orderBy('sell', 'desc')
+      ->get()
+      ->map(function ($row) {
+        $row->is_new = !in_array($row->m11, ['全', '北']);
+        return $row;
+      });
+  };
+  return view('guides.december', [
+    'fish' => $december('fish'),
+    'insect' => $december('insect'),
+  ]);
+});
+
 //家具服飾api
 Route::post('/items/search', 'ItemsController@getItemsSearch');
 Route::get('/items/getAllType', 'ItemsController@getAllType');
@@ -200,7 +218,7 @@ Route::get('/sitemap.xml', function () {
         '/npc/list', '/museum/list', '/art/list', '/expression/list',
         '/fish/list', '/insect/list', '/fossil/list', '/diy/list',
         '/kk/list', '/friend/list',
-        '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day',
+        '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december',
     ];
     $urls = [];
     foreach ($static as $path) {

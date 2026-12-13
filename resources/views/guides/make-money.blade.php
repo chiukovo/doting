@@ -137,6 +137,7 @@
             <ul>
               <li><a href="/guide/move-out">讓居民搬走教學</a>：自然搬走、露營地、amiibo 三種換居民方法</li>
               <li><a href="/guide/switch-gear">動森周邊選購指南</a>：amiibo 卡、Switch 主機與配件怎麼選</li>
+              <li><a href="/guide/december">12 月魚蟲圖鑑</a>：北半球新進場清單與完整出現時間</li>
               <li><a href="/guide/toy-day">聖誕節玩具日攻略</a>：12/24 鈴鈴送禮流程、飾品與獎勵清單</li>
               <li><a href="/animals/list">動物圖鑑</a>：查每位居民的個性、種族、生日與口頭禪</li>
               <li><a href="/fish/list">魚圖鑑</a>／<a href="/insect/list">昆蟲圖鑑</a>／<a href="/fossil/list">化石圖鑑</a>：查售價與出現時間</li>

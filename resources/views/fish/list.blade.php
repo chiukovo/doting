@@ -11,6 +11,7 @@
         <li class="breadcrumb-item active" aria-current="page">魚圖鑑</li>
       </ol>
     </nav>
+    <p>12 月北半球新魚進場中：<a href="/guide/december">12 月魚蟲圖鑑（新進場清單與完整出現時間）</a></p>
     @include('layouts.ads')
     <section>
       <div class="section-search row">
