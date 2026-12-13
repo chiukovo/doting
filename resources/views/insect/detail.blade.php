@@ -1,5 +1,6 @@
 @extends('layouts.web')
 @section('title', $detail['name'])
+@section('description', '動物森友會 ' . $detail['name'] . ' 昆蟲圖鑑：出現地點、時間、售價與月份分佈｜豆丁森友會')
 @section('content')
 <div class="content-wrap">
   <div class="container">

@@ -190,3 +190,41 @@ Route::get('/getPlant', 'ApiController@getPlant');
 Route::get('/getKK', 'ApiController@getKK');
 Route::get('/transData', 'ApiController@transData');
 Route::get('/updateItems', 'ApiController@updateItems');*/
+
+//sitemap (dynamic: static pages + all detail pages)
+Route::get('/sitemap.xml', function () {
+    $static = [
+        '/', '/instructions', '/statistics', '/donate',
+        '/items/all/list', '/furniture/list', '/apparel/list', '/plant/list',
+        '/animals/list', '/animals/analysis', '/animals/compatible',
+        '/npc/list', '/museum/list', '/art/list', '/expression/list',
+        '/fish/list', '/insect/list', '/fossil/list', '/diy/list',
+        '/kk/list', '/friend/list',
+        '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day',
+    ];
+    $urls = [];
+    foreach ($static as $path) {
+        $urls[] = 'https://doting.tw' . $path;
+    }
+    $detailTypes = [
+        'animals' => ['animal', 'name'],
+        'art' => ['art', 'name'],
+        'fish' => ['fish', 'name'],
+        'insect' => ['insect', 'name'],
+        'kk' => ['kk', 'img_name'],
+    ];
+    foreach ($detailTypes as $type => $cfg) {
+        $names = DB::table($cfg[0])->pluck($cfg[1]);
+        foreach ($names as $name) {
+            if ($name === null || $name === '') continue;
+            $urls[] = 'https://doting.tw/' . $type . '/detail?name=' . urlencode($name);
+        }
+    }
+    $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
+    $xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+    foreach ($urls as $url) {
+        $xml .= '  <url><loc>' . htmlspecialchars($url, ENT_XML1) . '</loc></url>' . "\n";
+    }
+    $xml .= '</urlset>' . "\n";
+    return response($xml, 200, ['Content-Type' => 'application/xml']);
+});

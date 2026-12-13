@@ -1,5 +1,6 @@
 @extends('layouts.web')
 @section('title', $detail->cn_name . ' 唱片')
+@section('description', '動物森友會 K.K. 唱片 ' . $detail->cn_name . ' 圖鑑｜豆丁森友會')
 @section('content')
 <div class="content-wrap">
   <div class="container">
