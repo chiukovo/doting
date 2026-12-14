@@ -117,6 +117,7 @@
 
             <h3 class="mt-4">相關工具與指南</h3>
             <ul>
+              <li><a href="/guide/snowboy">雪人攻略</a>：完美雪人比例、秒數法與大雪花 DIY</li>
               <li><a href="/guide/toy-day">聖誕節玩具日攻略</a>：12/24 鈴鈴送禮流程、飾品怎麼搖、獎勵清單</li>
               <li><a href="/guide/make-money">動物森友會怎麼賺錢</a>：大頭菜、化石、搖錢樹賺鈴錢教學</li>
               <li><a href="/fish/list">魚圖鑑</a>／<a href="/insect/list">昆蟲圖鑑</a>：查每種生物的出現月份與時間</li>

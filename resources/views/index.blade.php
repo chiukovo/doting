@@ -118,6 +118,10 @@
       <div class="card-body">
         <div class="row">
           <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/snowboy"><strong>雪人攻略：完美比例與大雪花</strong></a>
+            <p>雪季每天堆完美雪人拿冰雪 DIY 與大雪花：眼睛/耳朵高度比例、17 秒/12 秒秒數法一次搞懂。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
             <a href="/guide/december"><strong>12 月魚蟲圖鑑</strong></a>
             <p>北半球 12 月新進場魚蟲清單、完整出現時間與售價，遠東哲羅魚、皇帶魚先衝這兩種。</p>
           </div>

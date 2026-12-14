@@ -131,6 +131,7 @@
 
             <h3 class="mt-4">相關工具與指南</h3>
             <ul>
+              <li><a href="/guide/snowboy">雪人攻略</a>：完美雪人比例、秒數法與大雪花 DIY</li>
               <li><a href="/guide/december">12 月魚蟲圖鑑</a>：北半球新進場清單與完整出現時間</li>
               <li><a href="/guide/make-money">動物森友會怎麼賺錢</a>：大頭菜、化石、搖錢樹賺鈴錢教學</li>
               <li><a href="/guide/move-out">讓居民搬走教學</a>：自然搬走、露營地、amiibo 三種換居民方法</li>

@@ -65,6 +65,11 @@ Route::get('/guide/make-money', function () {
   return view('guides.make-money');
 });
 
+//guide: perfect snowboy (winter snow season)
+Route::get('/guide/snowboy', function () {
+  return view('guides.snowboy');
+});
+
 //guide: Toy Day (Christmas) event walkthrough
 Route::get('/guide/toy-day', function () {
   return view('guides.toy-day');
@@ -218,7 +223,7 @@ Route::get('/sitemap.xml', function () {
         '/npc/list', '/museum/list', '/art/list', '/expression/list',
         '/fish/list', '/insect/list', '/fossil/list', '/diy/list',
         '/kk/list', '/friend/list',
-        '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december',
+        '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december', '/guide/snowboy',
     ];
     $urls = [];
     foreach ($static as $path) {
