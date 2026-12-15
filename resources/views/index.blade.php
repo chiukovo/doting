@@ -118,6 +118,10 @@
       <div class="card-body">
         <div class="row">
           <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/festive-diy"><strong>節慶飾品 DIY 材料表（12/15–1/6）</strong></a>
+            <p>節慶季開跑：18 張節慶 DIY 方程式材料表、飾品怎麼搖、方程式從氣球與村民取得。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
             <a href="/guide/snowboy"><strong>雪人攻略：完美比例與大雪花</strong></a>
             <p>雪季每天堆完美雪人拿冰雪 DIY 與大雪花：眼睛/耳朵高度比例、17 秒/12 秒秒數法一次搞懂。</p>
           </div>

@@ -131,6 +131,7 @@
 
             <h3 class="mt-4">相關工具與指南</h3>
             <ul>
+              <li><a href="/guide/festive-diy">節慶飾品 DIY 材料表</a>：18 張節慶 DIY 方程式、飾品怎麼搖、全做一輪材料總量</li>
               <li><a href="/guide/snowboy">雪人攻略</a>：完美雪人比例、秒數法與大雪花 DIY</li>
               <li><a href="/guide/december">12 月魚蟲圖鑑</a>：北半球新進場清單與完整出現時間</li>
               <li><a href="/guide/make-money">動物森友會怎麼賺錢</a>：大頭菜、化石、搖錢樹賺鈴錢教學</li>

@@ -106,6 +106,7 @@
               <li class="sub-nav">
                 <a href="#">攻略</a>
                 <ul>
+                  <li><a href="/guide/festive-diy">節慶飾品 DIY</a></li>
                   <li><a href="/guide/snowboy">雪人攻略</a></li>
                   <li><a href="/guide/december">12 月魚蟲圖鑑</a></li>
                   <li><a href="/guide/toy-day">玩具日攻略</a></li>
