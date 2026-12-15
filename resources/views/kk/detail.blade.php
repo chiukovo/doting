@@ -45,14 +45,16 @@
             </div>
           </div>
           <div class="post-body">
+            @if($detail->kk_audio != '')
             <div class="card">
               <div class="card-header">聽歌</div>
               <div class="card-body">
                 <audio controls name="media">
-                  <source src="/animal/kk/{{ $detail->file_name }}.mp3" type="audio/mpeg">
+                  <source src="/animal/kk/{{ $detail->kk_audio }}.mp3" type="audio/mpeg">
                 </audio>
               </div>
             </div>
+            @endif
             @include('layouts.ads3')
             @include('layouts.relatedDetail')
           </div>

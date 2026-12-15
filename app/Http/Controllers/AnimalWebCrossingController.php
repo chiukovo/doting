@@ -51,12 +51,18 @@ class AnimalWebCrossingController extends Controller
             $detail->kk_cn_name = $kk->cn_name;
         }
 
+        $detail->kk_audio = '';
         if ($detail->kk != '') {
             //format
             $detail->kk = str_replace(".", "", $detail->kk);
             $detail->kk = str_replace(" ", "_", $detail->kk);
             $detail->kk = str_replace("'", "", $detail->kk);
+            $detail->kk = strtr($detail->kk, ['É' => 'E', 'é' => 'e', 'Ñ' => 'N', 'ñ' => 'n']);
+            $detail->kk = preg_replace('/_+/', '_', $detail->kk);
             $detail->kk = $detail->kk . '_Live';
+            if (file_exists(public_path('animal/kk/' . $detail->kk . '.mp3'))) {
+                $detail->kk_audio = $detail->kk;
+            }
         }
 
 

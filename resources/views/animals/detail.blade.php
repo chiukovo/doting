@@ -142,11 +142,13 @@
                       <div class="post-info-item">
                         <label style="width: 100px;">最喜歡的歌曲</label>
                         <span>{{ $detail->kk_cn_name }} / {{ $detail->kk }}</span>
+                        @if($detail->kk_audio != '')
                         <div class="post-info-audio">
                           <audio controls="" name="media">
-                            <source src="/animal/kk/{{ $detail->kk }}.mp3" type="audio/mpeg">
+                            <source src="/animal/kk/{{ $detail->kk_audio }}.mp3" type="audio/mpeg">
                           </audio>
                         </div>
+                        @endif
                       </div>
                     </div>
                     @endif

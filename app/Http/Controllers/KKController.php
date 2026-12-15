@@ -80,12 +80,18 @@ class KKController extends Controller
             return redirect('kk/list');
         }
         
+        $detail->kk_audio = '';
         if ($detail->file_name != '') {
             //format
             $detail->file_name = str_replace(".", "", $detail->file_name);
             $detail->file_name = str_replace(" ", "_", $detail->file_name);
             $detail->file_name = str_replace("'", "", $detail->file_name);
+            $detail->file_name = strtr($detail->file_name, ['É' => 'E', 'é' => 'e', 'Ñ' => 'N', 'ñ' => 'n']);
+            $detail->file_name = preg_replace('/_+/', '_', $detail->file_name);
             $detail->file_name = $detail->file_name . '_Live';
+            if (file_exists(public_path('animal/kk/' . $detail->file_name . '.mp3'))) {
+                $detail->kk_audio = $detail->file_name;
+            }
         }
 
         $type = 'kk';
