@@ -17,6 +17,7 @@ class ArtController extends Controller
         return view('art.list', [
             'text' => $text,
             'target' => $target,
+            'indexNames' => DB::table('art')->pluck('name')->filter()->values(),
         ]);
     }
 

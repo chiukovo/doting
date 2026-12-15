@@ -147,6 +147,7 @@
             </div>
           </div>
           @include('layouts.ads2')
+          @include('layouts.detailIndex', ['indexTitle' => '全部昆蟲索引', 'indexType' => 'insect'])
         </div>
       </div>
     </section>

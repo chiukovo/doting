@@ -171,6 +171,7 @@
             </div>
           </div>
           @include('layouts.ads2')
+          @include('layouts.detailIndex', ['indexTitle' => '全部居民索引', 'indexType' => 'animals'])
           <div class="card mt-3">
             <div class="card-header">動森攻略指南</div>
             <div class="card-body">

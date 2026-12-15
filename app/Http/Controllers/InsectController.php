@@ -23,6 +23,7 @@ class InsectController extends Controller
             'text' => $text,
             'target' => $target,
             'position' => $position,
+            'indexNames' => DB::table('insect')->pluck('name')->filter()->values(),
         ]);
     }
 

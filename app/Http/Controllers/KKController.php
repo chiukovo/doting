@@ -16,6 +16,7 @@ class KKController extends Controller
         return view('kk.list', [
             'text' => $text,
             'target' => $target,
+            'indexNames' => DB::table('kk')->pluck('img_name')->filter()->values(),
         ]);
     }
 

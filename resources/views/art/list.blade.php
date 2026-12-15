@@ -115,6 +115,7 @@
             </div>
           </div>
           @include('layouts.ads2')
+          @include('layouts.detailIndex', ['indexTitle' => '全部藝術品索引', 'indexType' => 'art'])
         </div>
       </div>
     </section>

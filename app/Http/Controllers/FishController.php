@@ -23,6 +23,7 @@ class FishController extends Controller
             'text' => $text,
             'target' => $target,
             'position' => $position,
+            'indexNames' => DB::table('fish')->pluck('name')->filter()->values(),
         ]);
     }
 

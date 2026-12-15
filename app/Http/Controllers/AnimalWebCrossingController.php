@@ -19,6 +19,7 @@ class AnimalWebCrossingController extends Controller
         return view('animals.list', [
             'type' => $type,
             'text' => $text,
+            'indexNames' => $type === 'animal' ? DB::table('animal')->pluck('name')->filter()->values() : collect(),
         ]);
     }
 

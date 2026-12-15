@@ -102,6 +102,7 @@
             </div>
           </div>
           @include('layouts.ads2')
+          @include('layouts.detailIndex', ['indexTitle' => '全部 KK 歌曲索引', 'indexType' => 'kk'])
         </div>
       </div>
     </section>
