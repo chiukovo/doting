@@ -54,6 +54,7 @@
               </div>
             </div>
             @include('layouts.ads3')
+            @include('layouts.relatedDetail')
           </div>
         </div>
       </div>

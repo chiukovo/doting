@@ -93,10 +93,28 @@ class KKController extends Controller
         //encode id and like current
         $result = computedMainData([$detail], $type, $type);
 
+        //同類圖鑑內連：無分類欄位，用 img_name 排序相鄰前後各 6（deterministic）
+        $allKk = DB::table('kk')->orderBy('img_name')->get(['img_name', 'cn_name']);
+        $kkIndex = $allKk->search(function ($row) use ($detail) {
+            return $row->img_name == $detail->img_name;
+        });
+        $relatedItems = [];
+        $kkCount = $allKk->count();
+        if ($kkIndex !== false && $kkCount > 1) {
+            for ($i = -6; $i <= 6; $i++) {
+                if ($i == 0) continue;
+                $row = $allKk[($kkIndex + $i + $kkCount) % $kkCount];
+                $relatedItems[] = ['name' => $row->img_name, 'label' => $row->cn_name];
+            }
+        }
+
         return view('kk.detail', [
             'type' => $type,
             'token' => $token,
-            'detail' => $result[0]
+            'detail' => $result[0],
+            'relatedItems' => $relatedItems,
+            'relatedType' => 'kk',
+            'relatedTitle' => '更多 K.K. 唱片圖鑑',
         ]);
     }
 

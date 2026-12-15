@@ -87,6 +87,42 @@ class FishController extends Controller
         //encode id and like current
         $result = computedMainData([(object)$detail], $type, $type);
 
+        //同類圖鑑內連：同位置優先，其次北半球月份重疊，再比價錢接近（deterministic）
+        $northMonths = [];
+        foreach ($months as $month) {
+            if ($detail['m' . $month] == '全' || $detail['m' . $month] == '北') {
+                $northMonths[] = $month;
+            }
+        }
+        $relatedItems = DB::table('fish')
+            ->where('id', '!=', $detail['id'])
+            ->get()
+            ->map(function ($row) use ($detail, $northMonths) {
+                $overlap = 0;
+                foreach ($northMonths as $month) {
+                    $v = $row->{'m' . $month};
+                    if ($v == '全' || $v == '北') {
+                        $overlap++;
+                    }
+                }
+                return [
+                    'name' => $row->name,
+                    'label' => $row->name,
+                    'samePosition' => ($row->position == $detail['position']) ? 1 : 0,
+                    'overlap' => $overlap,
+                    'priceDiff' => abs((int) $row->sell - (int) $detail['sell']),
+                ];
+            })
+            ->sort(function ($a, $b) {
+                if ($a['samePosition'] != $b['samePosition']) return $b['samePosition'] <=> $a['samePosition'];
+                if ($a['overlap'] != $b['overlap']) return $b['overlap'] <=> $a['overlap'];
+                if ($a['priceDiff'] != $b['priceDiff']) return $a['priceDiff'] <=> $b['priceDiff'];
+                return strcmp($a['name'], $b['name']);
+            })
+            ->take(12)
+            ->values()
+            ->all();
+
         return view('fish.detail', [
             'detail' => (array)$result[0],
             'months' => $months,
@@ -94,6 +130,9 @@ class FishController extends Controller
             'token' => $token,
             'dateRange1' => $dateRange1,
             'dateRange2' => $dateRange2,
+            'relatedItems' => $relatedItems,
+            'relatedType' => 'fish',
+            'relatedTitle' => '同類魚類圖鑑',
         ]);
     }
 

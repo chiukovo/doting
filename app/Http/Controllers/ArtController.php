@@ -85,10 +85,28 @@ class ArtController extends Controller
         //encode id and like current
         $result = computedMainData([$detail], $type, $type);
 
+        //同類圖鑑內連：無分類欄位，用名稱排序相鄰前後各 6（deterministic）
+        $allArt = DB::table('art')->orderBy('name')->get(['name']);
+        $artIndex = $allArt->search(function ($row) use ($detail) {
+            return $row->name == $detail->name;
+        });
+        $relatedItems = [];
+        $artCount = $allArt->count();
+        if ($artIndex !== false && $artCount > 1) {
+            for ($i = -6; $i <= 6; $i++) {
+                if ($i == 0) continue;
+                $row = $allArt[($artIndex + $i + $artCount) % $artCount];
+                $relatedItems[] = ['name' => $row->name, 'label' => $row->name];
+            }
+        }
+
         return view('art.detail', [
             'detail' => $result[0],
             'type' => $type,
             'token' => $token,
+            'relatedItems' => $relatedItems,
+            'relatedType' => 'art',
+            'relatedTitle' => '更多美術品圖鑑',
         ]);
     }
 }

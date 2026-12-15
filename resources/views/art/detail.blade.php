@@ -80,6 +80,7 @@
               </div>
             </div>
             @endif
+            @include('layouts.relatedDetail')
           </div>
         </div>
       </div>
