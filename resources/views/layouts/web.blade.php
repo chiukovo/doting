@@ -32,6 +32,7 @@
       margin: 20px 0;
     }
   </style>
+  @yield('jsonld')
 </head>
 <body>
   @php

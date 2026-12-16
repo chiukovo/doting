@@ -1,6 +1,16 @@
 @extends('layouts.web')
 @section('title', $detail['name'])
 @section('description', '動物森友會 ' . $detail['name'] . ' 魚圖鑑：出現地點、時間、售價與月份分佈｜豆丁森友會')
+@section('jsonld')
+@include('layouts.detailJsonLd', [
+  'ldName' => '動物森友會 ' . $detail['name'] . ' 魚圖鑑',
+  'ldCrumbName' => $detail['name'],
+  'ldDescription' => '動物森友會 ' . $detail['name'] . ' 魚圖鑑：出現地點、時間、售價與月份分佈｜豆丁森友會',
+  'ldListName' => '魚圖鑑',
+  'ldListUrl' => '/fish/list',
+  'ldImage' => '/other/' . $detail['name'] . '.png',
+])
+@endsection
 @section('content')
 <div class="content-wrap">
   <div class="container">

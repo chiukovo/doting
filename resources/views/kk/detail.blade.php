@@ -1,6 +1,16 @@
 @extends('layouts.web')
 @section('title', $detail->cn_name . ' 唱片')
 @section('description', '動物森友會 K.K. 唱片 ' . $detail->cn_name . ' 圖鑑｜豆丁森友會')
+@section('jsonld')
+@include('layouts.detailJsonLd', [
+  'ldName' => '動物森友會 K.K. 唱片 ' . $detail->cn_name . ' 圖鑑',
+  'ldCrumbName' => $detail->cn_name . '唱片',
+  'ldDescription' => '動物森友會 K.K. 唱片 ' . $detail->cn_name . ' 圖鑑｜豆丁森友會',
+  'ldListName' => '唱片',
+  'ldListUrl' => '/kk/list',
+  'ldImage' => '/kk/' . $detail->img_name . '.png',
+])
+@endsection
 @section('content')
 <div class="content-wrap">
   <div class="container">
