@@ -118,6 +118,10 @@
       <div class="card-body">
         <div class="row">
           <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/new-year"><strong>跨年倒數攻略（12/31–1/1）</strong></a>
+            <p>12/31 服務處整天關閉先注意：倒數流程、螢光棒與新年帽怎麼拿、元旦 500 哩與 1 月魚蟲清單。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
             <a href="/guide/festive-diy"><strong>節慶飾品 DIY 材料表（12/15–1/6）</strong></a>
             <p>節慶季開跑：18 張節慶 DIY 方程式材料表、飾品怎麼搖、方程式從氣球與村民取得。</p>
           </div>

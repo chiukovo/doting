@@ -117,6 +117,7 @@
 
             <h3 class="mt-4">相關工具與指南</h3>
             <ul>
+              <li><a href="/guide/new-year">跨年倒數攻略</a>：12/31 流程、元旦 500 哩與 1 月魚蟲清單</li>
               <li><a href="/guide/festive-diy">節慶飾品 DIY 材料表</a>：18 張節慶 DIY 方程式、飾品怎麼搖、全做一輪材料總量</li>
               <li><a href="/guide/snowboy">雪人攻略</a>：完美雪人比例、秒數法與大雪花 DIY</li>
               <li><a href="/guide/toy-day">聖誕節玩具日攻略</a>：12/24 鈴鈴送禮流程、飾品怎麼搖、獎勵清單</li>

@@ -98,6 +98,20 @@ Route::get('/guide/december', function () {
   ]);
 });
 
+//guide: New Year countdown + January critters (Northern Hemisphere), lists from DB month columns
+Route::get('/guide/new-year', function () {
+  $january = function ($table) {
+    return DB::table($table)
+      ->whereIn('m1', ['全', '北'])
+      ->orderBy('sell', 'desc')
+      ->get();
+  };
+  return view('guides.new-year', [
+    'fish' => $january('fish'),
+    'insect' => $january('insect'),
+  ]);
+});
+
 //家具服飾api
 Route::post('/items/search', 'ItemsController@getItemsSearch');
 Route::get('/items/getAllType', 'ItemsController@getAllType');
@@ -228,7 +242,7 @@ Route::get('/sitemap.xml', function () {
         '/npc/list', '/museum/list', '/art/list', '/expression/list',
         '/fish/list', '/insect/list', '/fossil/list', '/diy/list',
         '/kk/list', '/friend/list',
-        '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december', '/guide/snowboy', '/guide/festive-diy',
+        '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december', '/guide/snowboy', '/guide/festive-diy', '/guide/new-year',
     ];
     $urls = [];
     foreach ($static as $path) {
