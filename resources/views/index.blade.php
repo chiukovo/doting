@@ -130,6 +130,10 @@
             <p>雪季每天堆完美雪人拿冰雪 DIY 與大雪花：眼睛/耳朵高度比例、17 秒/12 秒秒數法一次搞懂。</p>
           </div>
           <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/seafood"><strong>海產圖鑑（全 40 種潛水生物）</strong></a>
+            <p>裙帶菜到大硨磲全 40 種：南北半球月份、時間、影子大小與售價，12 月先衝海豬與鱈場蟹。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
             <a href="/guide/december"><strong>12 月魚蟲圖鑑</strong></a>
             <p>北半球 12 月新進場魚蟲清單、完整出現時間與售價，遠東哲羅魚、皇帶魚先衝這兩種。</p>
           </div>

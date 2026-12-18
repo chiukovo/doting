@@ -98,6 +98,11 @@ Route::get('/guide/december', function () {
   ]);
 });
 
+//guide: Sea creatures (all 40 diving critters)
+Route::get('/guide/seafood', function () {
+  return view('guides.seafood');
+});
+
 //guide: New Year countdown + January critters (Northern Hemisphere), lists from DB month columns
 Route::get('/guide/new-year', function () {
   $january = function ($table) {
@@ -242,7 +247,7 @@ Route::get('/sitemap.xml', function () {
         '/npc/list', '/museum/list', '/art/list', '/expression/list',
         '/fish/list', '/insect/list', '/fossil/list', '/diy/list',
         '/kk/list', '/friend/list',
-        '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december', '/guide/snowboy', '/guide/festive-diy', '/guide/new-year',
+        '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december', '/guide/snowboy', '/guide/festive-diy', '/guide/new-year', '/guide/seafood',
     ];
     $urls = [];
     foreach ($static as $path) {
