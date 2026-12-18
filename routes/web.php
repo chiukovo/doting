@@ -98,6 +98,11 @@ Route::get('/guide/december', function () {
   ]);
 });
 
+//guide: Flower breeding (all 8 species hybrid recipes, blue/gold roses)
+Route::get('/guide/flowers', function () {
+  return view('guides.flowers');
+});
+
 //guide: Sea creatures (all 40 diving critters)
 Route::get('/guide/seafood', function () {
   return view('guides.seafood');
@@ -247,7 +252,7 @@ Route::get('/sitemap.xml', function () {
         '/npc/list', '/museum/list', '/art/list', '/expression/list',
         '/fish/list', '/insect/list', '/fossil/list', '/diy/list',
         '/kk/list', '/friend/list',
-        '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december', '/guide/snowboy', '/guide/festive-diy', '/guide/new-year', '/guide/seafood',
+        '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december', '/guide/snowboy', '/guide/festive-diy', '/guide/new-year', '/guide/seafood', '/guide/flowers',
     ];
     $urls = [];
     foreach ($static as $path) {

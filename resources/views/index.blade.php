@@ -134,6 +134,10 @@
             <p>裙帶菜到大硨磲全 40 種：南北半球月份、時間、影子大小與售價，12 月先衝海豬與鱈場蟹。</p>
           </div>
           <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/flowers"><strong>花卉交配攻略（藍玫瑰／金玫瑰）</strong></a>
+            <p>全 8 種花異色配方與機率表：藍玫瑰四步驟、金玫瑰金水壺條件、綠菊花與紫色花種法。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
             <a href="/guide/december"><strong>12 月魚蟲圖鑑</strong></a>
             <p>北半球 12 月新進場魚蟲清單、完整出現時間與售價，遠東哲羅魚、皇帶魚先衝這兩種。</p>
           </div>
