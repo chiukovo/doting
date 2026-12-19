@@ -113,6 +113,7 @@
                   <li><a href="/guide/december">12 月魚蟲圖鑑</a></li>
                   <li><a href="/guide/seafood">海產圖鑑（全 40 種）</a></li>
                   <li><a href="/guide/flowers">花卉交配攻略</a></li>
+                  <li><a href="/guide/zodiac">流星雨與星座家具</a></li>
                   <li><a href="/guide/toy-day">玩具日攻略</a></li>
                   <li><a href="/guide/make-money">怎麼賺錢教學</a></li>
                   <li><a href="/guide/move-out">讓居民搬走教學</a></li>

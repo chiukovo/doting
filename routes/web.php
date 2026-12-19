@@ -103,6 +103,11 @@ Route::get('/guide/flowers', function () {
   return view('guides.flowers');
 });
 
+//guide: Shooting stars & zodiac furniture (wishing caps, 12 zodiac DIY)
+Route::get('/guide/zodiac', function () {
+  return view('guides.zodiac');
+});
+
 //guide: Sea creatures (all 40 diving critters)
 Route::get('/guide/seafood', function () {
   return view('guides.seafood');
@@ -252,7 +257,7 @@ Route::get('/sitemap.xml', function () {
         '/npc/list', '/museum/list', '/art/list', '/expression/list',
         '/fish/list', '/insect/list', '/fossil/list', '/diy/list',
         '/kk/list', '/friend/list',
-        '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december', '/guide/snowboy', '/guide/festive-diy', '/guide/new-year', '/guide/seafood', '/guide/flowers',
+        '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december', '/guide/snowboy', '/guide/festive-diy', '/guide/new-year', '/guide/seafood', '/guide/flowers', '/guide/zodiac',
     ];
     $urls = [];
     foreach ($static as $path) {

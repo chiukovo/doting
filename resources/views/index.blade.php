@@ -138,6 +138,10 @@
             <p>全 8 種花異色配方與機率表：藍玫瑰四步驟、金玫瑰金水壺條件、綠菊花與紫色花種法。</p>
           </div>
           <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/zodiac"><strong>流星雨與星座家具攻略（12/22 摩羯座開跑）</strong></a>
+            <p>許願上限 20、訪客加成 40、12 件星座 DIY 材料表，摩羯座擺飾材料先存好。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
             <a href="/guide/december"><strong>12 月魚蟲圖鑑</strong></a>
             <p>北半球 12 月新進場魚蟲清單、完整出現時間與售價，遠東哲羅魚、皇帶魚先衝這兩種。</p>
           </div>
