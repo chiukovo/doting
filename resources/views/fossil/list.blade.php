@@ -1,5 +1,6 @@
 @extends('layouts.web')
 @section('title', '化石圖鑑')
+@section('description', $pageDescription)
 @section('content')
 <div id="app" class="content-wrap" v-cloak>
   <div class="container">
@@ -117,6 +118,7 @@
             </div>
           </div>
           @include('layouts.ads2')
+          @include('layouts.categoryIndex')
         </div>
       </div>
     </section>

@@ -13,9 +13,19 @@ class FossilController extends Controller
         $text = $request->input('text', '');
         $target = $request->input('target', '');
 
+        $names = DB::table('fossil')->orderBy('name')->pluck('name')->filter()->unique()->values();
+        $total = DB::table('fossil')->count();
+        $ssrIndex = $names->map(function ($name) {
+            return ['label' => $name, 'count' => null, 'href' => '/fossil/list?text=' . urlencode($name)];
+        })->all();
+
         return view('fossil.list', [
             'text' => $text,
             'target' => $target,
+            'pageDescription' => '動物森友會化石圖鑑：共 ' . $total . ' 件化石，含各部位化石的售價與介紹，可依名稱搜尋並追蹤博物館捐贈進度。',
+            'ssrTitle' => '全部化石索引',
+            'ssrIntro' => '共 ' . $total . ' 件化石，點下方名稱可直接搜尋該化石的售價與介紹，挖到化石記得先拿給傅達鑑定再捐贈。',
+            'ssrIndex' => $ssrIndex,
         ]);
     }
 

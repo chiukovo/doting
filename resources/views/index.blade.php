@@ -71,19 +71,19 @@
         </a>
       </li>
       <li>
-        <a href="/apparel/list" class="first-nav-item">
+        <a href="/furniture/list" class="first-nav-item">
           <span class="t1">家具</span>
           <span class="t2">家具</span>
-          <div class="black icon__apparel"></div>
-          <div class="white icon__apparel"></div>
+          <div class="black icon__furniture"></div>
+          <div class="white icon__furniture"></div>
         </a>
       </li>
       <li>
-        <a href="/furniture/list" class="first-nav-item">
+        <a href="/apparel/list" class="first-nav-item">
           <span class="t1">服飾</span>
           <span class="t2">服飾</span>
-          <div class="black icon__furniture"></div>
-          <div class="white icon__furniture"></div>
+          <div class="black icon__apparel"></div>
+          <div class="white icon__apparel"></div>
         </a>
       </li>
       <li>

@@ -14,9 +14,28 @@ class DiyController extends Controller
         $text = $request->input('text', '');
         $target = $request->input('target', '');
 
+        $categories = DB::table('diy')->whereNotNull('type')->where('type', '!=', '')
+            ->select('type', DB::raw('count(*) as c'))
+            ->groupBy('type')->orderBy('c', 'desc')->get();
+        $total = DB::table('diy')->count();
+
+        $category = $request->input('category', '');
+        if (!$categories->contains('type', $category)) {
+            $category = '';
+        }
+
+        $ssrIndex = $categories->map(function ($row) {
+            return ['label' => $row->type, 'count' => $row->c, 'href' => '/diy/list?category=' . urlencode($row->type)];
+        })->all();
+
         return view('diy.list', [
             'text' => $text,
             'target' => $target,
+            'category' => $category,
+            'pageDescription' => '動物森友會 DIY 方程式圖鑑：共 ' . $total . ' 張方程式，依家具、裝備、小物件、工具等類型分類，可搜尋材料與取得方式，追蹤收藏進度。',
+            'ssrTitle' => '方程式類型索引',
+            'ssrIntro' => '共 ' . $total . ' 張 DIY 方程式，點下方類型可直接篩選（部分方程式未標類型，可用關鍵字搜尋名稱或材料）。',
+            'ssrIndex' => $ssrIndex,
         ]);
     }
 
@@ -25,8 +44,13 @@ class DiyController extends Controller
         $text = $request->input('text', '');
         $type = $request->input('type', '');
         $target = $request->input('target', '');
+        $category = $request->input('category', []);
 
         $diy = DB::table('diy');
+
+        if (!empty($category) && is_array($category)) {
+            $diy->whereIn('type', $category);
+        }
 
         if ($text != '') {
            $diy->where('name', 'like', '%' . $text . '%')

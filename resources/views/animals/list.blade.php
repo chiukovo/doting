@@ -1,5 +1,6 @@
 @extends('layouts.web')
-@section('title', '動物圖鑑')
+@section('title', $type == 'npc' ? '動物NPC圖鑑' : '動物圖鑑')
+@section('description', $type == 'npc' ? '動物森友會動物 NPC 圖鑑：狸克、西施惠、傅達等 NPC 介紹與生日整理，可依種族、個性搜尋。' : '動物森友會動物圖鑑：全部居民的種族、個性、生日、口頭禪與喜歡的禮物整理，可依種族、個性、生日搜尋。')
 @section('content')
 <div id="app" class="content-wrap" v-cloak>
   <div class="container">
@@ -172,6 +173,7 @@
           </div>
           @include('layouts.ads2')
           @include('layouts.detailIndex', ['indexTitle' => '全部居民索引', 'indexType' => 'animals'])
+          @include('layouts.categoryIndex')
           <div class="card mt-3">
             <div class="card-header">動森攻略指南</div>
             <div class="card-body">

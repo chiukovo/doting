@@ -1,5 +1,6 @@
 @extends('layouts.web')
-@section('title', 'DIY圖鑑')
+@section('title', 'DIY方程式圖鑑')
+@section('description', $pageDescription)
 @section('content')
 <div id="app" class="content-wrap" v-cloak>
   <div class="container">
@@ -108,6 +109,7 @@
             </div>
           </div>
           @include('layouts.ads2')
+          @include('layouts.categoryIndex')
         </div>
       </div>
     </section>
@@ -136,6 +138,7 @@
       searchData: {
         text: "{{ $text }}",
         target: "{{ $target }}",
+        category: @json($category ? [$category] : []),
       }
     },
     mounted() {
@@ -211,6 +214,7 @@
            page: this.page,
            text: this.searchData.text,
            target: this.searchData.target,
+           category: this.searchData.category,
            type: this.type
          }).then((response) => {
            if (response.data.length) {
@@ -227,6 +231,8 @@
       clearAll() {
         this.searchData = {
           text: '',
+          target: '',
+          category: [],
         }
 
         this.searchDefault()

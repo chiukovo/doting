@@ -16,10 +16,24 @@ class AnimalWebCrossingController extends Controller
         $type = $request->route()->getName();
         $type = is_null($type) ? 'animal' : $type;
 
+        $ssrIndex = [];
+        $ssrIntro = '';
+        if ($type === 'npc') {
+            $npcNames = DB::table('animal')->where('info', '!=', '')
+                ->orderBy('name')->pluck('name')->filter()->unique()->values();
+            $ssrIndex = $npcNames->map(function ($name) {
+                return ['label' => $name, 'count' => null, 'href' => '/animals/detail?name=' . urlencode($name)];
+            })->all();
+            $ssrIntro = '共 ' . count($ssrIndex) . ' 位動物 NPC，點下方名字可看每位 NPC 的介紹與生日。';
+        }
+
         return view('animals.list', [
             'type' => $type,
             'text' => $text,
             'indexNames' => $type === 'animal' ? DB::table('animal')->pluck('name')->filter()->values() : collect(),
+            'ssrTitle' => '全部 NPC 索引',
+            'ssrIntro' => $ssrIntro,
+            'ssrIndex' => $ssrIndex,
         ]);
     }
 

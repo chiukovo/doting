@@ -1,5 +1,6 @@
 @extends('layouts.web')
-@section('title', '表情')
+@section('title', '表情圖鑑')
+@section('description', $pageDescription)
 @section('content')
 <div id="app" class="content-wrap" v-cloak>
   <div class="container">
@@ -124,6 +125,7 @@
             </div>
           </div>
           @include('layouts.ads2')
+          @include('layouts.categoryIndex')
         </div>
       </div>
     </section>
@@ -153,7 +155,7 @@
       searchData: {
         text: "{{ $text }}",
         target: "{{ $target }}",
-        category: [],
+        category: @json($category ? [$category] : []),
       }
     },
     mounted() {

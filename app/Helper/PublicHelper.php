@@ -388,12 +388,12 @@ if (!function_exists('getCountItems')) {
 						case 'apparel':
 							$name = '家具';
 							$imgUrl = '/itemsNew/大熊熊_20.png';
-							$href = '/apparel/list?target=';
+							$href = '/furniture/list?target=';
 							break;
 						case 'furniture':
 							$name = '服飾';
 							$imgUrl = '/itemsNew/雨衣_0.png';
-							$href = '/furniture/list?target=';
+							$href = '/apparel/list?target=';
 							break;
 						case 'plant':
 							$name = '植物';
