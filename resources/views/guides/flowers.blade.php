@@ -120,7 +120,7 @@
 
             <h3 class="mt-4">五、金玫瑰怎麼種</h3>
             <ul>
-              <li>先把島嶼評價提升到 <strong>5 星</strong>，西施惠會給<strong>金色澆水壺</strong>的 DIY 方程式（材料需要金礦石）。</li>
+              <li>先把<a href="/guide/island-rating">島嶼評價提升到 <strong>5 星</strong></a>，西施惠會給<strong>金色澆水壺</strong>的 DIY 方程式（材料需要金礦石）。</li>
               <li>種出黑玫瑰（紅＋紅，25%），再用金色澆水壺<strong>直接澆在黑玫瑰上</strong>，之後黑玫瑰旁邊的空格有機會長出金玫瑰。</li>
               <li>金玫瑰不能再交配繁殖，要量產就重複澆黑玫瑰；金玫瑰摘下來一朵可賣 1,000 鈴錢，也是花環等 DIY 的材料。</li>
             </ul>
