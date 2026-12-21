@@ -1,5 +1,6 @@
 @extends('layouts.web')
 @section('title', '動物森友會怎麼賺錢？大頭菜、化石、搖錢樹賺鈴錢完整教學')
+@section('description', '動物森友會怎麼賺錢？大頭菜買賣、化石鑑定、搖錢樹埋 10,000 回收 30,000、敲金錢石與 DIY 高價收購，附賺錢方法比較表與新手每日功課清單。')
 @section('content')
 <div class="content-wrap">
   <div class="container">

@@ -1,5 +1,6 @@
 @extends('layouts.web')
 @section('title', '動森周邊怎麼買？amiibo 卡、Switch 主機與配件選購指南')
+@section('description', '動森周邊怎麼買？amiibo 卡怎麼挑、Switch OLED／一般版／Lite 主機怎麼選、實體卡與數位版差別、必買配件清單，選購指南一次看懂。')
 @section('content')
 <div class="content-wrap">
   <div class="container">

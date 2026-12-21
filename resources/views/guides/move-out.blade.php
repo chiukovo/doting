@@ -1,5 +1,6 @@
 @extends('layouts.web')
 @section('title', '動物森友會怎麼讓居民搬走？3 種方法完整教學')
+@section('description', '動物森友會怎麼讓居民搬走？自然搬走泡泡、露營地邀請、amiibo 指定替換 3 種方法完整教學，附比較表與常見問題，換島民不用碰運氣。')
 @section('content')
 <div class="content-wrap">
   <div class="container">

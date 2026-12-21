@@ -1,5 +1,6 @@
 @extends('layouts.web')
 @section('title', '動物森友會雪人怎麼堆？完美雪人比例、秒數法與大雪花 DIY 攻略')
+@section('description', '動物森友會雪人怎麼堆？完美雪人比例（身體眼睛高度、頭耳朵高度）、17 秒＋12 秒秒數法、大雪花與冰雪 DIY 方程式取得方式完整攻略。')
 @section('content')
 <div class="content-wrap">
   <div class="container">
