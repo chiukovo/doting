@@ -1,5 +1,6 @@
 @extends('layouts.web')
 @section('title', '動物森友會聖誕節玩具日攻略：12/24 鈴鈴送禮流程、飾品怎麼搖、獎勵清單')
+@section('description', '動物森友會玩具日（12/24）攻略：鈴鈴送禮流程、飾品怎麼搖、玩具日獎勵清單，聖誕節前先準備好禮物與飾品。')
 @section('content')
 <div class="content-wrap">
   <div class="container">

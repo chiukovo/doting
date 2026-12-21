@@ -112,6 +112,9 @@
       </li>
     </ul>
   </div>
+  <div class="container">
+    <div class="card mt-3" style="border:2px solid #c0392b;"><div class="card-body"><a href="/guide/toy-day"><strong>🎄 12/24 玩具日倒數中 — 鈴鈴送禮攻略先看</strong></a><p>玩具日就在 12/24：鈴鈴送禮流程、飾品怎麼搖、獎勵清單，禮物要事前準備，別等當天才看。同期活動：<a href="/guide/zodiac">12/22 起摩羯座星星碎片季</a>、<a href="/guide/festive-diy">節慶飾品 DIY（到 1/6）</a>。</p></div></div>
+  </div>
   <div class="container mt-3">
     <div class="card">
       <div class="card-header">動物森友會攻略</div>
