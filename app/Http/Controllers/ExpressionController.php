@@ -27,7 +27,15 @@ class ExpressionController extends Controller
             return ['label' => $row->from, 'count' => $row->c, 'href' => '/expression/list?category=' . urlencode($row->from)];
         })->all();
 
+        $nameIndex = DB::table('expression')->whereNotNull('name')->where('name', '!=', '')
+            ->distinct()->orderBy('name')->pluck('name')
+            ->map(function ($name) {
+                return ['label' => $name, 'count' => null, 'href' => '/expression/detail?name=' . urlencode($name)];
+            })->all();
+
         return view('expression.list', [
+            'nameIndex' => $nameIndex,
+            'nameIndexTitle' => '全部表情索引',
             'text' => $text,
             'target' => $target,
             'category' => $category,
@@ -35,6 +43,46 @@ class ExpressionController extends Controller
             'ssrTitle' => '依個性分類索引',
             'ssrIntro' => '共 ' . $total . ' 個表情動作，點下方個性分類可直接篩選，跟對應個性的村民打好關係就有機會學到。',
             'ssrIndex' => $ssrIndex,
+        ]);
+    }
+
+    // One indexable page per expression name.
+    public function detail(Request $request)
+    {
+        $name = trim((string) $request->input('name', ''));
+        if ($name === '') {
+            return redirect('/expression/list');
+        }
+        $first = DB::table('expression')->where('name', $name)->orderBy('id')->first();
+        if (!$first) {
+            return redirect('/expression/list');
+        }
+        $from = $first->from;
+        $pageDescription = '動物森友會 ' . $name . ' 表情圖鑑：'
+            . ($from ? '由' . $from . '個性村民教授，' : '')
+            . ($first->source ? $first->source . '，' : '')
+            . '表情取得來源與村民個性一覽｜豆丁森友會';
+        $intro = $name . ' 是動物森友會的表情動作'
+            . ($from ? '，由' . $from . '個性的村民教授' : '')
+            . ($first->source ? '，' . $first->source : '')
+            . '。跟對應個性的村民打好關係、經常聊天，就有機會學到這個表情。';
+
+        $relatedItems = DB::table('expression')->where('name', '!=', $name)
+            ->orderByRaw('CASE WHEN `from` = ? THEN 0 ELSE 1 END', [$from])
+            ->orderBy('name')->limit(24)
+            ->pluck('name')
+            ->map(function ($relatedName) {
+                return ['name' => $relatedName, 'label' => $relatedName];
+            })->all();
+
+        return view('expression.detail', [
+            'name' => $name,
+            'first' => $first,
+            'pageDescription' => $pageDescription,
+            'intro' => $intro,
+            'relatedItems' => $relatedItems,
+            'relatedType' => 'expression',
+            'relatedTitle' => $from ? '同個性與更多表情圖鑑' : '更多表情圖鑑',
         ]);
     }
 

@@ -126,6 +126,9 @@
           </div>
           @include('layouts.ads2')
           @include('layouts.categoryIndex')
+          @if(!empty($nameIndex))
+            @include('layouts.categoryIndex', ['ssrIndex' => $nameIndex, 'ssrTitle' => $nameIndexTitle, 'ssrIntro' => null])
+          @endif
         </div>
       </div>
     </section>

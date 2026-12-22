@@ -180,6 +180,7 @@ Route::post('/art/search', 'ArtController@getArtSearch');
 
 //表情
 Route::get('/expression/list', 'ExpressionController@list')->name('expression');
+Route::get('/expression/detail', 'ExpressionController@detail');
 Route::post('/expression/search', 'ExpressionController@getSearch');
 Route::get('/expression/getAllType', 'ExpressionController@getAllType');
 
@@ -195,10 +196,12 @@ Route::post('/insect/search', 'InsectController@getInsectSearch');
 
 //化石
 Route::get('/fossil/list', 'FossilController@list')->name('fossil');
+Route::get('/fossil/detail', 'FossilController@detail');
 Route::post('/fossil/search', 'FossilController@getFossilSearch');
 
 //Diy
 Route::get('/diy/list', 'DiyController@list');
+Route::get('/diy/detail', 'DiyController@detail');
 Route::post('/diy/search', 'DiyController@getDiySearch');
 
 //kk
@@ -294,6 +297,12 @@ Route::get('/sitemap.xml', function () {
             $itemQuery->whereNotIn('category', $apparelCategories);
         }
         foreach ($itemQuery->distinct()->pluck('name') as $name) {
+            $urls[] = 'https://doting.tw/' . $kind . '/detail?name=' . urlencode($name);
+        }
+    }
+    // diy/fossil/expression detail pages: one per distinct name
+    foreach (['diy' => 'diy', 'fossil' => 'fossil', 'expression' => 'expression'] as $kind => $table) {
+        foreach (DB::table($table)->whereNotNull('name')->where('name', '!=', '')->distinct()->pluck('name') as $name) {
             $urls[] = 'https://doting.tw/' . $kind . '/detail?name=' . urlencode($name);
         }
     }

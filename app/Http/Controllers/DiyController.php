@@ -28,7 +28,15 @@ class DiyController extends Controller
             return ['label' => $row->type, 'count' => $row->c, 'href' => '/diy/list?category=' . urlencode($row->type)];
         })->all();
 
+        $nameIndex = DB::table('diy')->whereNotNull('name')->where('name', '!=', '')
+            ->distinct()->orderBy('name')->pluck('name')
+            ->map(function ($name) {
+                return ['label' => $name, 'count' => null, 'href' => '/diy/detail?name=' . urlencode($name)];
+            })->all();
+
         return view('diy.list', [
+            'nameIndex' => $nameIndex,
+            'nameIndexTitle' => '全部DIY方程式索引',
             'text' => $text,
             'target' => $target,
             'category' => $category,
@@ -36,6 +44,53 @@ class DiyController extends Controller
             'ssrTitle' => '方程式類型索引',
             'ssrIntro' => '共 ' . $total . ' 張 DIY 方程式，點下方類型可直接篩選（部分方程式未標類型，可用關鍵字搜尋名稱或材料）。',
             'ssrIndex' => $ssrIndex,
+        ]);
+    }
+
+    // One indexable page per distinct recipe name.
+    public function detail(Request $request)
+    {
+        $name = trim((string) $request->input('name', ''));
+        if ($name === '') {
+            return redirect('/diy/list');
+        }
+        $rows = DB::table('diy')->where('name', $name)->orderBy('id')->get();
+        if ($rows->isEmpty()) {
+            return redirect('/diy/list');
+        }
+        $first = $rows->first();
+        $materials = $rows->pluck('diy')->filter()->unique()->implode('；');
+        $types = $rows->pluck('type')->filter()->unique()->values();
+        $gets = $rows->pluck('get')->filter()->unique()->values();
+
+        $pageDescription = '動物森友會 ' . $name . ' DIY方程式圖鑑：製作材料 ' . $materials
+            . ($gets->count() ? '，取得方式 ' . $gets->implode('、') : '')
+            . '，材料與取得方式一覽｜豆丁森友會';
+        $intro = $name . ' 是動物森友會的 DIY 方程式'
+            . ($types->count() ? '（' . $types->implode('、') . '類）' : '')
+            . '，製作材料為 ' . $materials . '。'
+            . ($gets->count() ? '方程式取得方式：' . $gets->implode('、') . '。' : '')
+            . '下方列出材料、類型與取得方式，方便對照收藏進度。';
+
+        $relatedQuery = DB::table('diy')->where('name', '!=', $name);
+        if ($types->count()) {
+            $relatedQuery->whereIn('type', $types);
+        }
+        $relatedItems = $relatedQuery->select('name')->distinct()->orderBy('name')->limit(24)
+            ->pluck('name')
+            ->map(function ($relatedName) {
+                return ['name' => $relatedName, 'label' => $relatedName];
+            })->all();
+
+        return view('diy.detail', [
+            'name' => $name,
+            'rows' => $rows,
+            'first' => $first,
+            'pageDescription' => $pageDescription,
+            'intro' => $intro,
+            'relatedItems' => $relatedItems,
+            'relatedType' => 'diy',
+            'relatedTitle' => $types->count() ? '同類型DIY方程式圖鑑' : '更多DIY方程式圖鑑',
         ]);
     }
 
