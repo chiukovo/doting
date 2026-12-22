@@ -45,8 +45,8 @@ class ItemsController extends Controller
         if ($routeName == 'plant') {
             $ssrIndex = DB::table('items_new')->where('category', '植物')
                 ->orderBy('name')->pluck('name')->filter()->unique()->values()
-                ->map(function ($name) use ($basePath) {
-                    return ['label' => $name, 'count' => null, 'href' => $basePath . '?text=' . urlencode($name)];
+                ->map(function ($name) {
+                    return ['label' => $name, 'count' => null, 'href' => '/furniture/detail?name=' . urlencode($name)];
                 })->all();
             $ssrTitle = '全部植物索引';
         } else {
@@ -54,6 +54,23 @@ class ItemsController extends Controller
                 return ['label' => $row->category, 'count' => $row->c, 'href' => $basePath . '?category=' . urlencode($row->category)];
             })->all();
             $ssrTitle = '分類索引';
+        }
+
+        // SSR name index linking every distinct item to its detail page
+        $nameIndex = null;
+        $nameIndexTitle = null;
+        if ($routeName == 'furniture' || $routeName == 'apparel') {
+            $nameQuery = DB::table('items_new')->whereNotNull('name')->where('name', '!=', '');
+            if ($routeName == 'apparel') {
+                $nameQuery->whereIn('category', $apparelCategories);
+            } else {
+                $nameQuery->whereNotIn('category', $apparelCategories);
+            }
+            $nameIndex = $nameQuery->distinct()->orderBy('name')->pluck('name')
+                ->map(function ($name) use ($routeName) {
+                    return ['label' => $name, 'count' => null, 'href' => '/' . $routeName . '/detail?name=' . urlencode($name)];
+                })->all();
+            $nameIndexTitle = ($routeName == 'furniture' ? '全部家具' : '全部服飾') . '索引';
         }
 
         $meta = [
@@ -82,6 +99,87 @@ class ItemsController extends Controller
             'ssrTitle' => $ssrTitle,
             'ssrIntro' => $page[2],
             'ssrIndex' => $ssrIndex,
+            'nameIndex' => $nameIndex,
+            'nameIndexTitle' => $nameIndexTitle,
+        ]);
+    }
+
+    public function furnitureDetail(Request $request)
+    {
+        return $this->itemDetail($request, 'furniture');
+    }
+
+    public function apparelDetail(Request $request)
+    {
+        return $this->itemDetail($request, 'apparel');
+    }
+
+    // One indexable page per distinct item name, aggregating all color variants.
+    private function itemDetail(Request $request, $kind)
+    {
+        $name = trim((string) $request->input('name', ''));
+        if ($name === '') {
+            return redirect('/' . $kind . '/list');
+        }
+
+        $apparelCategories = ItemsServices::getFurnitureAllType();
+        $query = DB::table('items_new')->where('name', $name);
+        if ($kind == 'apparel') {
+            $query->whereIn('category', $apparelCategories);
+        } else {
+            $query->whereNotIn('category', $apparelCategories);
+        }
+        $variants = $query->orderBy('id')->get();
+        if ($variants->isEmpty()) {
+            return redirect('/' . $kind . '/list');
+        }
+
+        $first = $variants->first();
+        $kindLabel = $kind == 'furniture' ? '家具' : '服飾';
+        $categories = $variants->pluck('category')->unique()->values();
+        $colors = $variants->pluck('color')->filter()->unique()->values();
+        $buyPrices = $variants->pluck('buy')->filter(function ($v) {
+            return $v !== null && $v !== '';
+        })->map(function ($v) {
+            return (int) $v;
+        })->unique()->values();
+
+        $priceText = '';
+        if ($buyPrices->count() == 1) {
+            $priceText = '價格 ' . number_format($buyPrices->first()) . ' 鈴錢，';
+        } elseif ($buyPrices->count() > 1) {
+            $priceText = '價格 ' . number_format($buyPrices->min()) . '–' . number_format($buyPrices->max()) . ' 鈴錢，';
+        }
+        $pageDescription = '動物森友會 ' . $name . ' ' . $kindLabel . '圖鑑：共 ' . $variants->count()
+            . ' 種樣式，' . $priceText . '各樣式顏色、賣價、尺寸與取得方式一覽｜豆丁森友會';
+        $intro = $name . ' 是動物森友會的' . $categories->implode('、') . '類' . $kindLabel
+            . '，共有 ' . $variants->count() . ' 種樣式'
+            . ($colors->count() ? '（' . $colors->implode('、') . '）' : '')
+            . '。' . ($priceText ? '購買' . $priceText : '')
+            . '下方表格列出每個樣式的圖片、價格、賣價、尺寸與取得方式，方便對照收藏。';
+
+        $relatedItems = DB::table('items_new')
+            ->whereIn('category', $categories)
+            ->where('name', '!=', $name)
+            ->select('name')->distinct()->orderBy('name')->limit(24)
+            ->pluck('name')
+            ->map(function ($relatedName) {
+                return ['name' => $relatedName, 'label' => $relatedName];
+            })->all();
+
+        return view('items.detail', [
+            'name' => $name,
+            'kind' => $kind,
+            'kindLabel' => $kindLabel,
+            'variants' => $variants,
+            'first' => $first,
+            'categories' => $categories,
+            'colors' => $colors,
+            'pageDescription' => $pageDescription,
+            'intro' => $intro,
+            'relatedItems' => $relatedItems,
+            'relatedType' => $kind,
+            'relatedTitle' => '同分類' . $kindLabel . '圖鑑',
         ]);
     }
 

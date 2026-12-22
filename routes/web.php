@@ -142,9 +142,11 @@ Route::get('/items/all/list', 'ItemsController@list')->name('all');
 
 //家具
 Route::get('/furniture/list', 'ItemsController@list')->name('furniture');
+Route::get('/furniture/detail', 'ItemsController@furnitureDetail');
 
 //服飾
 Route::get('/apparel/list', 'ItemsController@list')->name('apparel');
+Route::get('/apparel/detail', 'ItemsController@apparelDetail');
 
 //植物
 Route::get('/plant/list', 'ItemsController@list')->name('plant');
@@ -280,6 +282,19 @@ Route::get('/sitemap.xml', function () {
         foreach ($names as $name) {
             if ($name === null || $name === '') continue;
             $urls[] = 'https://doting.tw/' . $type . '/detail?name=' . urlencode($name);
+        }
+    }
+    // furniture/apparel detail pages: one per distinct item name
+    $apparelCategories = \App\Services\ItemsServices::getFurnitureAllType();
+    foreach (['furniture' => false, 'apparel' => true] as $kind => $isApparel) {
+        $itemQuery = DB::table('items_new')->whereNotNull('name')->where('name', '!=', '');
+        if ($isApparel) {
+            $itemQuery->whereIn('category', $apparelCategories);
+        } else {
+            $itemQuery->whereNotIn('category', $apparelCategories);
+        }
+        foreach ($itemQuery->distinct()->pluck('name') as $name) {
+            $urls[] = 'https://doting.tw/' . $kind . '/detail?name=' . urlencode($name);
         }
     }
     $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
