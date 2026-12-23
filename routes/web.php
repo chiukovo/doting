@@ -263,7 +263,7 @@ Route::get('/sitemap.xml', function () {
     $static = [
         '/', '/instructions', '/statistics', '/donate',
         '/items/all/list', '/furniture/list', '/apparel/list', '/plant/list',
-        '/animals/list', '/animals/analysis', '/animals/compatible',
+        '/animals/list', '/animals/compatible',
         '/npc/list', '/museum/list', '/art/list', '/expression/list',
         '/fish/list', '/insect/list', '/fossil/list', '/diy/list',
         '/kk/list', '/friend/list',
