@@ -113,7 +113,7 @@
     </ul>
   </div>
   <div class="container">
-    <div class="card mt-3" style="border:2px solid #c0392b;"><div class="card-body"><a href="/guide/toy-day"><strong>🎄 12/24 玩具日倒數中 — 鈴鈴送禮攻略先看</strong></a><p>玩具日就在 12/24：鈴鈴送禮流程、飾品怎麼搖、獎勵清單，禮物要事前準備，別等當天才看。同期活動：<a href="/guide/zodiac">12/22 起摩羯座星星碎片季</a>、<a href="/guide/festive-diy">節慶飾品 DIY（到 1/6）</a>。</p></div></div>
+    <div class="card mt-3" style="border:2px solid #c0392b;"><div class="card-body"><a href="/guide/new-year"><strong>🎆 跨年倒數攻略 — 12/31 流程、元旦 500 哩先看</strong></a><p>12/31 服務處整天關閉、23:00 村民聚集廣場倒數，螢光棒、拉炮、新年帽怎麼拿，元旦自動給 500 哩。同期活動：<a href="/guide/festive-diy">節慶飾品 DIY（到 1/6）</a>、<a href="/guide/zodiac">摩羯座星星碎片季</a>、<a href="/guide/snowboy">雪人製作攻略</a>。</p></div></div>
   </div>
   <div class="container mt-3">
     <div class="card">
