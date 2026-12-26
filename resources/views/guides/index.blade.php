@@ -1,0 +1,98 @@
+@extends('layouts.web')
+@section('title', '動物森友會攻略總覽：季節活動、魚蟲圖鑑、島嶼經營與賺錢教學')
+@section('description', '動物森友會攻略總覽：跨年倒數、節慶飾品 DIY、雪人、12 月魚蟲圖鑑、海產圖鑑、花卉交配、星座家具、島嶼評價五星、玩具日、賺錢教學、居民搬走與周邊選購，12 篇完整攻略一次看。')
+@section('content')
+<div class="content-wrap">
+  <div class="container">
+    <h2 class="content-title">動物森友會攻略總覽：季節活動、魚蟲圖鑑、島嶼經營與賺錢教學</h2>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="/">首頁</a></li>
+        <li class="breadcrumb-item active" aria-current="page">攻略總覽</li>
+      </ol>
+    </nav>
+    <section class="post">
+      <div class="row justify-content-md-center">
+        <div class="col">
+          <div class="post-body">
+            <p>本站的《集合啦！動物森友會》攻略都在這裡，依<strong>季節活動、生物圖鑑、島嶼經營、賺錢與選購</strong>四類整理。冬季先看跨年倒數與節慶 DIY，圖鑑缺口查魚蟲與海產清單，想把島弄到五星或讓不喜歡的居民搬走，也有完整步驟教學。</p>
+
+            <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-2560043137442562"
+                 data-ad-slot="4286195067"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>
+                 (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+
+            <h3 class="mt-4">一、季節活動（冬季優先）</h3>
+            <ul>
+              <li><a href="/guide/new-year">跨年倒數攻略</a>：12/31 流程、螢光棒與新年帽怎麼拿、元旦 500 哩，附 1 月北半球魚蟲清單</li>
+              <li><a href="/guide/festive-diy">節慶飾品 DIY 方程式一覽</a>：18 張節慶 DIY 材料表，節慶季到 1/6，飾品怎麼搖一次看懂</li>
+              <li><a href="/guide/snowboy">雪人怎麼堆</a>：完美雪人比例、秒數法與大雪花 DIY 攻略</li>
+              <li><a href="/guide/toy-day">聖誕節玩具日攻略</a>：12/24 鈴鈴送禮流程、飾品怎麼搖、獎勵清單</li>
+              <li><a href="/guide/zodiac">流星雨與星座家具攻略</a>：許願方法、星星碎片上限、12 件星座 DIY 材料表</li>
+            </ul>
+
+            <h3 class="mt-4">二、生物圖鑑</h3>
+            <ul>
+              <li><a href="/guide/december">12 月魚蟲圖鑑（北半球）</a>：新進場清單與完整出現時間、售價</li>
+              <li><a href="/guide/seafood">海產圖鑑</a>：全 40 種潛水生物出現月份、時間、影子與售價</li>
+              <li><a href="/fish/list">魚圖鑑</a>／<a href="/insect/list">昆蟲圖鑑</a>／<a href="/animals/list">動物圖鑑</a>：查每種生物與居民的完整資料</li>
+            </ul>
+
+            <h3 class="mt-4">三、島嶼經營</h3>
+            <ul>
+              <li><a href="/guide/island-rating">島嶼評價五星攻略</a>：開發點數 665＋景觀點數 450 門檻與扣分條件</li>
+              <li><a href="/guide/flowers">花卉交配攻略</a>：藍玫瑰、金玫瑰、綠菊花怎麼種，全 8 種花異色配方表</li>
+              <li><a href="/guide/move-out">怎麼讓居民搬走</a>：3 種方法完整教學，不用打人也不用圍柵欄</li>
+            </ul>
+
+            <h3 class="mt-4">四、賺錢與選購</h3>
+            <ul>
+              <li><a href="/guide/make-money">動物森友會怎麼賺錢</a>：大頭菜、化石、搖錢樹賺鈴錢完整教學</li>
+              <li><a href="/guide/switch-gear">動森周邊怎麼買</a>：amiibo 卡、Switch 主機與配件選購指南</li>
+            </ul>
+
+            <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+            <ins class="adsbygoogle"
+                 style="display:block; text-align:center;"
+                 data-ad-layout="in-article"
+                 data-ad-format="fluid"
+                 data-ad-client="ca-pub-2560043137442562"
+                 data-ad-slot="5054429360"></ins>
+            <script>
+                 (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+
+            <script type="application/ld+json">
+            {
+              "@@context": "https://schema.org",
+              "@@type": "ItemList",
+              "name": "動物森友會攻略總覽",
+              "itemListElement": [
+                { "@@type": "ListItem", "position": 1, "url": "https://doting.tw/guide/new-year", "name": "跨年倒數攻略" },
+                { "@@type": "ListItem", "position": 2, "url": "https://doting.tw/guide/festive-diy", "name": "節慶飾品 DIY 方程式一覽" },
+                { "@@type": "ListItem", "position": 3, "url": "https://doting.tw/guide/snowboy", "name": "雪人怎麼堆" },
+                { "@@type": "ListItem", "position": 4, "url": "https://doting.tw/guide/toy-day", "name": "聖誕節玩具日攻略" },
+                { "@@type": "ListItem", "position": 5, "url": "https://doting.tw/guide/zodiac", "name": "流星雨與星座家具攻略" },
+                { "@@type": "ListItem", "position": 6, "url": "https://doting.tw/guide/december", "name": "12 月魚蟲圖鑑（北半球）" },
+                { "@@type": "ListItem", "position": 7, "url": "https://doting.tw/guide/seafood", "name": "海產圖鑑" },
+                { "@@type": "ListItem", "position": 8, "url": "https://doting.tw/guide/island-rating", "name": "島嶼評價五星攻略" },
+                { "@@type": "ListItem", "position": 9, "url": "https://doting.tw/guide/flowers", "name": "花卉交配攻略" },
+                { "@@type": "ListItem", "position": 10, "url": "https://doting.tw/guide/move-out", "name": "怎麼讓居民搬走" },
+                { "@@type": "ListItem", "position": 11, "url": "https://doting.tw/guide/make-money", "name": "動物森友會怎麼賺錢" },
+                { "@@type": "ListItem", "position": 12, "url": "https://doting.tw/guide/switch-gear", "name": "動森周邊怎麼買" }
+              ]
+            }
+            </script>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+@endsection
