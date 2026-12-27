@@ -113,6 +113,11 @@ Route::get('/guide/island-rating', function () {
   return view('guides.island-rating');
 });
 
+//guide: Golden tools (6 unlock conditions + durability)
+Route::get('/guide/golden-tools', function () {
+  return view('guides.golden-tools');
+});
+
 //guide: Shooting stars & zodiac furniture (wishing caps, 12 zodiac DIY)
 Route::get('/guide/zodiac', function () {
   return view('guides.zodiac');
@@ -272,7 +277,7 @@ Route::get('/sitemap.xml', function () {
         '/npc/list', '/museum/list', '/art/list', '/expression/list',
         '/fish/list', '/insect/list', '/fossil/list', '/diy/list',
         '/kk/list', '/friend/list',
-        '/guide', '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december', '/guide/snowboy', '/guide/festive-diy', '/guide/new-year', '/guide/seafood', '/guide/flowers', '/guide/zodiac', '/guide/island-rating',
+        '/guide', '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december', '/guide/snowboy', '/guide/festive-diy', '/guide/new-year', '/guide/seafood', '/guide/flowers', '/guide/zodiac', '/guide/island-rating', '/guide/golden-tools',
     ];
     $urls = [];
     foreach ($static as $path) {

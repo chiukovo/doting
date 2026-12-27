@@ -129,6 +129,7 @@
             <h3 class="mt-4">相關工具與指南</h3>
             <ul>
               <li><a href="/guide/flowers">花卉交配攻略</a>：藍玫瑰、金玫瑰與全 8 種花異色配方</li>
+              <li><a href="/guide/golden-tools">金色工具取得攻略</a>：金澆水壺之外 5 件金色工具的解鎖條件</li>
               <li><a href="/guide/make-money">動物森友會怎麼賺錢</a>：大頭菜、化石、搖錢樹賺鈴錢教學</li>
               <li><a href="/guide/december">12 月魚蟲圖鑑</a>：北半球 12 月魚蟲完整清單</li>
               <li><a href="/guide/seafood">海產圖鑑（全 40 種）</a>：潛水生物月份、時間與售價</li>
