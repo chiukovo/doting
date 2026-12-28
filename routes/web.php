@@ -118,6 +118,11 @@ Route::get('/guide/golden-tools', function () {
   return view('guides.golden-tools');
 });
 
+//guide: Fishing Tourney (2027-01-09, points/prizes/gold trophy)
+Route::get('/guide/fishing-tourney', function () {
+  return view('guides.fishing-tourney');
+});
+
 //guide: Shooting stars & zodiac furniture (wishing caps, 12 zodiac DIY)
 Route::get('/guide/zodiac', function () {
   return view('guides.zodiac');
@@ -277,7 +282,7 @@ Route::get('/sitemap.xml', function () {
         '/npc/list', '/museum/list', '/art/list', '/expression/list',
         '/fish/list', '/insect/list', '/fossil/list', '/diy/list',
         '/kk/list', '/friend/list',
-        '/guide', '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december', '/guide/snowboy', '/guide/festive-diy', '/guide/new-year', '/guide/seafood', '/guide/flowers', '/guide/zodiac', '/guide/island-rating', '/guide/golden-tools',
+        '/guide', '/guide/move-out', '/guide/switch-gear', '/guide/make-money', '/guide/toy-day', '/guide/december', '/guide/snowboy', '/guide/festive-diy', '/guide/new-year', '/guide/seafood', '/guide/flowers', '/guide/zodiac', '/guide/island-rating', '/guide/golden-tools', '/guide/fishing-tourney',
     ];
     $urls = [];
     foreach ($static as $path) {
