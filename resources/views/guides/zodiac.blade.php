@@ -144,6 +144,7 @@
               <li><a href="/diy/list">DIY 方程式圖鑑</a>：查全部 DIY 材料</li>
               <li><a href="/guide/december">12 月魚蟲圖鑑</a>：北半球 12 月魚蟲完整清單</li>
               <li><a href="/guide/festive-diy">節慶飾品 DIY 材料表</a>：12/15–1/6 節慶季材料整理</li>
+              <li><a href="/guide/meteor-shower">流星雨許願攻略</a>：傅珂找法與星星碎片刷取效率</li>
               <li><a href="/guide/new-year">跨年倒數攻略</a>：12/31 倒數流程與元旦獎勵</li>
               <li><a href="/guide/make-money">動物森友會怎麼賺錢</a>：大頭菜、化石、搖錢樹賺鈴錢教學</li>
             </ul>

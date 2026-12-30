@@ -53,6 +53,7 @@
               <li><a href="/guide/fishing-tourney">釣魚大會攻略</a>：2027年1月9日舉辦、點數計算、13種獎品與金獎盃300分打法</li>
               <li><a href="/guide/campsite">露營地刷島民攻略</a>：amiibo邀請三天流程、隨機訪客換島民與空地規則</li>
               <li><a href="/guide/coffee">鴿子老闆咖啡店攻略</a>：開店條件、外帶咖啡與51天獎勵一覽</li>
+              <li><a href="/guide/meteor-shower">流星雨許願攻略</a>：傅珂找法、星星碎片刷取上限與航平星碎島</li>
             </ul>
 
             <h3 class="mt-4">四、賺錢與選購</h3>
@@ -93,7 +94,8 @@
                 { "@@type": "ListItem", "position": 13, "url": "https://doting.tw/guide/golden-tools", "name": "金色工具取得攻略" },
                 { "@@type": "ListItem", "position": 14, "url": "https://doting.tw/guide/fishing-tourney", "name": "釣魚大會攻略" },
                 { "@@type": "ListItem", "position": 15, "url": "https://doting.tw/guide/campsite", "name": "露營地刷島民攻略" },
-                { "@@type": "ListItem", "position": 16, "url": "https://doting.tw/guide/coffee", "name": "鴿子老闆咖啡店攻略" }
+                { "@@type": "ListItem", "position": 16, "url": "https://doting.tw/guide/coffee", "name": "鴿子老闆咖啡店攻略" },
+                { "@@type": "ListItem", "position": 17, "url": "https://doting.tw/guide/meteor-shower", "name": "流星雨許願攻略" }
               ]
             }
             </script>

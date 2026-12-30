@@ -129,8 +129,13 @@ Route::get('/guide/campsite', function () {
 });
 
 //guide: Brewster cafe (unlock conditions, takeout, 51-day rewards)
-Route::get('/guide/coffee', function () {
+Route::get('/guide/coffee', '/guide/meteor-shower', function () {
   return view('guides.coffee');
+});
+
+//guide: meteor shower wishing (Celeste, star fragment farming)
+Route::get('/guide/meteor-shower', function () {
+  return view('guides.meteor-shower');
 });
 
 //guide: Shooting stars & zodiac furniture (wishing caps, 12 zodiac DIY)
