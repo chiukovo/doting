@@ -136,6 +136,7 @@
 
             <h3 class="mt-4">相關工具與指南</h3>
             <ul>
+              <li><a href="/guide/turnip">大頭菜攻略</a>：價格模式判斷與賣出時機，玩大頭菜前必看</li>
               <li><a href="/guide/move-out">讓居民搬走教學</a>：自然搬走、露營地、amiibo 三種換居民方法</li>
               <li><a href="/guide/switch-gear">動森周邊選購指南</a>：amiibo 卡、Switch 主機與配件怎麼選</li>
               <li><a href="/guide/december">12 月魚蟲圖鑑</a>：北半球新進場清單與完整出現時間</li>
