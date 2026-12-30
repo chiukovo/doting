@@ -129,7 +129,7 @@ Route::get('/guide/campsite', function () {
 });
 
 //guide: Brewster cafe (unlock conditions, takeout, 51-day rewards)
-Route::get('/guide/coffee', '/guide/meteor-shower', function () {
+Route::get('/guide/coffee', function () {
   return view('guides.coffee');
 });
 
