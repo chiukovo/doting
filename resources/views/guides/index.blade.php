@@ -1,6 +1,6 @@
 @extends('layouts.web')
 @section('title', '動物森友會攻略總覽：季節活動、魚蟲圖鑑、島嶼經營與賺錢教學')
-@section('description', '動物森友會攻略總覽：跨年倒數、節慶飾品 DIY、雪人、12 月魚蟲圖鑑、海產圖鑑、花卉交配、星座家具、島嶼評價五星、玩具日、賺錢教學、居民搬走與周邊選購，18 篇完整攻略一次看。')
+@section('description', '動物森友會攻略總覽：跨年倒數、節慶飾品 DIY、雪人、12 月魚蟲圖鑑、海產圖鑑、花卉交配、星座家具、島嶼評價五星、玩具日、賺錢教學、居民搬走與周邊選購，19 篇完整攻略一次看。')
 @section('content')
 <div class="content-wrap">
   <div class="container">
@@ -54,6 +54,7 @@
               <li><a href="/guide/campsite">露營地刷島民攻略</a>：amiibo邀請三天流程、隨機訪客換島民與空地規則</li>
               <li><a href="/guide/coffee">鴿子老闆咖啡店攻略</a>：開店條件、外帶咖啡與51天獎勵一覽</li>
               <li><a href="/guide/meteor-shower">流星雨許願攻略</a>：傅珂找法、星星碎片刷取上限與航平星碎島</li>
+              <li><a href="/guide/villager-photo">村民照片攻略</a>：親密度等級、送禮加分表與照片取得機率</li>
             </ul>
 
             <h3 class="mt-4">四、賺錢與選購</h3>
@@ -97,7 +98,8 @@
                 { "@@type": "ListItem", "position": 15, "url": "https://doting.tw/guide/campsite", "name": "露營地刷島民攻略" },
                 { "@@type": "ListItem", "position": 16, "url": "https://doting.tw/guide/coffee", "name": "鴿子老闆咖啡店攻略" },
                 { "@@type": "ListItem", "position": 17, "url": "https://doting.tw/guide/meteor-shower", "name": "流星雨許願攻略" },
-                { "@@type": "ListItem", "position": 18, "url": "https://doting.tw/guide/turnip", "name": "大頭菜攻略" }
+                { "@@type": "ListItem", "position": 18, "url": "https://doting.tw/guide/turnip", "name": "大頭菜攻略" },
+                { "@@type": "ListItem", "position": 19, "url": "https://doting.tw/guide/villager-photo", "name": "村民照片攻略" }
               ]
             }
             </script>
