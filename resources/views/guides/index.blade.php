@@ -55,6 +55,7 @@
               <li><a href="/guide/coffee">鴿子老闆咖啡店攻略</a>：開店條件、外帶咖啡與51天獎勵一覽</li>
               <li><a href="/guide/meteor-shower">流星雨許願攻略</a>：傅珂找法、星星碎片刷取上限與航平星碎島</li>
               <li><a href="/guide/villager-photo">村民照片攻略</a>：親密度等級、送禮加分表與照片取得機率</li>
+              <li><a href="/guide/january">1月活動總覽</a>：釣魚大會1/9、節慶DIY到1/6、摩羯座季到1/19</li>
             </ul>
 
             <h3 class="mt-4">四、賺錢與選購</h3>
@@ -99,7 +100,8 @@
                 { "@@type": "ListItem", "position": 16, "url": "https://doting.tw/guide/coffee", "name": "鴿子老闆咖啡店攻略" },
                 { "@@type": "ListItem", "position": 17, "url": "https://doting.tw/guide/meteor-shower", "name": "流星雨許願攻略" },
                 { "@@type": "ListItem", "position": 18, "url": "https://doting.tw/guide/turnip", "name": "大頭菜攻略" },
-                { "@@type": "ListItem", "position": 19, "url": "https://doting.tw/guide/villager-photo", "name": "村民照片攻略" }
+                { "@@type": "ListItem", "position": 19, "url": "https://doting.tw/guide/villager-photo", "name": "村民照片攻略" },
+                { "@@type": "ListItem", "position": 20, "url": "https://doting.tw/guide/january", "name": "1月活動總覽" }
               ]
             }
             </script>
