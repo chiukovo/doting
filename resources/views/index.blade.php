@@ -113,7 +113,7 @@
     </ul>
   </div>
   <div class="container">
-    <div class="card mt-3" style="border:2px solid #c0392b;"><div class="card-body"><a href="/guide/new-year"><strong>🎆 跨年倒數攻略 — 12/31 流程、元旦 500 哩先看</strong></a><p>12/31 服務處整天關閉、23:00 村民聚集廣場倒數，螢光棒、拉炮、新年帽怎麼拿，元旦自動給 500 哩。同期活動：<a href="/guide/festive-diy">節慶飾品 DIY（到 1/6）</a>、<a href="/guide/zodiac">摩羯座星星碎片季</a>、<a href="/guide/snowboy">雪人製作攻略</a>。</p></div></div>
+    <div class="card mt-3" style="border:2px solid #c0392b;"><div class="card-body"><a href="/guide/fishing-tourney"><strong>🎣 1/9 釣魚大會攻略 — 積分、獎品與獎盃先看</strong></a><p>新年第一場釣魚大會 1/9 登場：怎麼衝分、獎品與銅銀金獎盃門檻、魚餌準備一次看。同期活動：<a href="/guide/festive-diy">節慶飾品 DIY 最後幾天（至 1/6）</a>、<a href="/guide/zodiac">摩羯座星星碎片季</a>、<a href="/guide/snowboy">雪人製作攻略</a>。</p></div></div>
   </div>
   <div class="container mt-3">
     <div class="card">
