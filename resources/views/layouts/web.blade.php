@@ -108,6 +108,14 @@
                 <a href="#">攻略</a>
                 <ul>
                   <li><a href="/guide">攻略總覽</a></li>
+                  <li><a href="/guide/january">1 月活動總覽</a></li>
+                  <li><a href="/guide/fishing-tourney">釣魚大會攻略（1/9）</a></li>
+                  <li><a href="/guide/turnip">大頭菜攻略</a></li>
+                  <li><a href="/guide/villager-photo">村民照片攻略</a></li>
+                  <li><a href="/guide/meteor-shower">流星雨許願攻略</a></li>
+                  <li><a href="/guide/coffee">鴿子老闆咖啡店攻略</a></li>
+                  <li><a href="/guide/campsite">露營地刷島民攻略</a></li>
+                  <li><a href="/guide/golden-tools">金色工具攻略</a></li>
                   <li><a href="/guide/new-year">跨年倒數攻略</a></li>
                   <li><a href="/guide/festive-diy">節慶飾品 DIY</a></li>
                   <li><a href="/guide/snowboy">雪人攻略</a></li>

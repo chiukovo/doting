@@ -121,6 +121,38 @@
       <div class="card-body">
         <div class="row">
           <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/january"><strong>1 月活動總覽：重要日期一次看完</strong></a>
+            <p>節慶季至 1/6、1/9 釣魚大會、1/19 星座換季、雪人季至 2/24，1 月截止日排成一張表。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/fishing-tourney"><strong>釣魚大會攻略（1/9）</strong></a>
+            <p>積分怎麼衝、獎品與銅銀金獎盃門檻、魚餌準備，新年第一場先看這篇。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/turnip"><strong>大頭菜攻略：價格模式與賣出時機</strong></a>
+            <p>四種價格走勢怎麼判斷、尖峰出現時機，買賣大頭菜前先對模式。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/villager-photo"><strong>村民照片攻略：親密度與送禮</strong></a>
+            <p>親密度怎麼升、禮物怎麼送才有效，拿到村民照片的機率與方法。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/meteor-shower"><strong>流星雨許願攻略</strong></a>
+            <p>傅珂怎麼找、許願上限與星星碎片刷取，星座家具材料來源一次看。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/coffee"><strong>鴿子老闆咖啡店攻略</strong></a>
+            <p>咖啡店開店條件、外帶咖啡與每日獎勵，博物館二樓的固定行程。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/campsite"><strong>露營地刷島民攻略</strong></a>
+            <p>amiibo 三天邀請流程、隨機訪客換島民方法，想換居民先看這篇。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/golden-tools"><strong>金色工具取得攻略</strong></a>
+            <p>6 件金色工具解鎖條件與耐久一覽，金水壺、金斧頭怎麼拿。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
             <a href="/guide/new-year"><strong>跨年倒數攻略（12/31–1/1）</strong></a>
             <p>12/31 服務處整天關閉先注意：倒數流程、螢光棒與新年帽怎麼拿、元旦 500 哩與 1 月魚蟲清單。</p>
           </div>
