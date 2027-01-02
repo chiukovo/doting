@@ -125,6 +125,7 @@
               <li><a href="/guide/zodiac">星座碎片攻略</a>：十二星座日期與碎片用法</li>
               <li><a href="/guide/meteor-shower">流星雨許願攻略</a>：傅珂找法與星星碎片刷取</li>
               <li><a href="/guide/snowboy">雪人攻略</a>：完美比例與大雪花領法，堆到 2/24</li>
+              <li><a href="/guide/museum">博物館攻略</a>：316 件捐贈總數與藝術展廳解鎖</li>
               <li><a href="/guide/villager-photo">村民照片攻略</a>：情人節前先把親密度升起來</li>
               <li><a href="/guide/campsite">露營地刷島民攻略</a>：amiibo 邀請與換島民流程</li>
               <li><a href="/guide">攻略總覽</a>：全部攻略分類索引</li>
