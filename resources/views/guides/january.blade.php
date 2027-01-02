@@ -118,6 +118,7 @@
 
             <h3 class="mt-4">相關工具與指南</h3>
             <ul>
+              <li><a href="/guide/february">2 月活動總覽</a>：嘉年華 2/8、農曆新年 2/6、情人節 2/14</li>
               <li><a href="/guide/fishing-tourney">釣魚大會攻略</a>：點數、獎品與獎盃門檻</li>
               <li><a href="/guide/festive-diy">節慶 DIY 攻略</a>：18 件配方與裝飾品材料總表</li>
               <li><a href="/guide/zodiac">星座碎片攻略</a>：十二星座日期與碎片用法</li>

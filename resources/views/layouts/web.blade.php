@@ -108,6 +108,7 @@
                 <a href="#">攻略</a>
                 <ul>
                   <li><a href="/guide">攻略總覽</a></li>
+                  <li><a href="/guide/february">2 月活動總覽（嘉年華 2/8）</a></li>
                   <li><a href="/guide/january">1 月活動總覽</a></li>
                   <li><a href="/guide/fishing-tourney">釣魚大會攻略（1/9）</a></li>
                   <li><a href="/guide/turnip">大頭菜攻略</a></li>

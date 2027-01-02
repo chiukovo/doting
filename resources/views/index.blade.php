@@ -121,6 +121,10 @@
       <div class="card-body">
         <div class="row">
           <div class="col-12 col-md-6 mt-2">
+            <a href="/guide/february"><strong>2 月活動總覽：嘉年華 2/8、春節、情人節</strong></a>
+            <p>嘉年華抓羽毛換家具、農曆新年與情人節季節商品、冬天 2/24 結束，2 月日期排成一張表。</p>
+          </div>
+          <div class="col-12 col-md-6 mt-2">
             <a href="/guide/january"><strong>1 月活動總覽：重要日期一次看完</strong></a>
             <p>節慶季至 1/6、1/9 釣魚大會、1/19 星座換季、雪人季至 2/24，1 月截止日排成一張表。</p>
           </div>

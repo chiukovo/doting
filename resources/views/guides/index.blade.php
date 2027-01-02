@@ -1,6 +1,6 @@
 @extends('layouts.web')
 @section('title', '動物森友會攻略總覽：季節活動、魚蟲圖鑑、島嶼經營與賺錢教學')
-@section('description', '動物森友會攻略總覽：跨年倒數、節慶飾品 DIY、雪人、12 月魚蟲圖鑑、海產圖鑑、花卉交配、星座家具、島嶼評價五星、玩具日、賺錢教學、居民搬走與周邊選購，19 篇完整攻略一次看。')
+@section('description', '動物森友會攻略總覽：跨年倒數、節慶飾品 DIY、雪人、12 月魚蟲圖鑑、海產圖鑑、花卉交配、星座家具、島嶼評價五星、玩具日、賺錢教學、居民搬走與周邊選購，21 篇完整攻略一次看。')
 @section('content')
 <div class="content-wrap">
   <div class="container">
@@ -56,6 +56,7 @@
               <li><a href="/guide/meteor-shower">流星雨許願攻略</a>：傅珂找法、星星碎片刷取上限與航平星碎島</li>
               <li><a href="/guide/villager-photo">村民照片攻略</a>：親密度等級、送禮加分表與照片取得機率</li>
               <li><a href="/guide/january">1月活動總覽</a>：釣魚大會1/9、節慶DIY到1/6、摩羯座季到1/19</li>
+              <li><a href="/guide/february">2月活動總覽</a>：嘉年華2/8、農曆新年2/6、情人節2/14、冬天到2/24</li>
             </ul>
 
             <h3 class="mt-4">四、賺錢與選購</h3>
@@ -101,7 +102,8 @@
                 { "@@type": "ListItem", "position": 17, "url": "https://doting.tw/guide/meteor-shower", "name": "流星雨許願攻略" },
                 { "@@type": "ListItem", "position": 18, "url": "https://doting.tw/guide/turnip", "name": "大頭菜攻略" },
                 { "@@type": "ListItem", "position": 19, "url": "https://doting.tw/guide/villager-photo", "name": "村民照片攻略" },
-                { "@@type": "ListItem", "position": 20, "url": "https://doting.tw/guide/january", "name": "1月活動總覽" }
+                { "@@type": "ListItem", "position": 20, "url": "https://doting.tw/guide/january", "name": "1月活動總覽" },
+                { "@@type": "ListItem", "position": 21, "url": "https://doting.tw/guide/february", "name": "2月活動總覽" }
               ]
             }
             </script>
